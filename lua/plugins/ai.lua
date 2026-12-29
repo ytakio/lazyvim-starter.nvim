@@ -37,6 +37,8 @@ return {
           api_key_name = "", -- Dummy
           model = "strata",
           timeout = 30000, -- Timeout in milliseconds
+          use_response_api = false,
+          support_previous_response_id = false,
           extra_request_body = { max_tokens = 262144 },
         },
         -- lmstudio = {
