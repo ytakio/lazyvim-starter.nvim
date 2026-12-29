@@ -41,6 +41,16 @@ return {
           support_previous_response_id = false,
           extra_request_body = { max_tokens = 262144 },
         },
+        win = {
+          __inherited_from = "openai",
+          endpoint = "http://192.168.1.110:47832/v1",
+          api_key_name = "", -- Dummy
+          model = "strata",
+          timeout = 30000, -- Timeout in milliseconds
+          use_response_api = false,
+          support_previous_response_id = false,
+          extra_request_body = { max_tokens = 262144 },
+        },
         -- lmstudio = {
         --   __inherited_from = "openai",
         --   endpoint = "http://127.0.0.1:1234/v1",
@@ -55,6 +65,8 @@ return {
           api_key_name = "SAKURA_AI_ACCOUNT_TOKEN", -- The name of the environment variable that contains the API key
           model = "preview/Kimi-K2.7-Code",
           timeout = 30000, -- Timeout in milliseconds
+          use_response_api = false,
+          support_previous_response_id = false,
           extra_request_body = { max_tokens = 32 * 1024 },
         },
         sakura_dev = {
@@ -71,7 +83,7 @@ return {
       -- TAVILY_API_KEY is unset and search is available via the web-search / mcp-searxng
       -- MCP servers instead.
       disabled_tools = { "web_search_tavily" },
-      behaviour = {
+      behavior = {
         auto_suggestions = false, -- Experimental stage
         auto_set_highlight_group = true,
         auto_set_keymaps = true,
